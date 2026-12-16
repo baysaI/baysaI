@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 190" width="470" height="190" role="img" aria-label="cypilan: Classifieds marketplace for Cyprus in five languages with RTL, bidding, messaging, reviews and an admin panel.">
+<rect x=".5" y=".5" width="469" height="189" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="1" y="1" width="468" height="3" rx="1.5" fill="#1f6feb" opacity=".9"/>
+<text x="28" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#58a6ff" letter-spacing=".5">FULL-STACK</text>
+<text x="28" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#e6edf3">cypilan</text>
+<text x="28" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8b949e">Classifieds marketplace for Cyprus in five languages with</text><text x="28" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8b949e">RTL, bidding, messaging, reviews and an admin panel.</text>
+<text x="28" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">Node.js · Express · SQLite</text>
+
+</svg>
